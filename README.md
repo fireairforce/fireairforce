@@ -1,2 +1,2 @@
-I am zoomdong, a web developer.
+I am zoomdong, AI Programmer.
 
